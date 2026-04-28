@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Family Profit First Setup Guide | Hidden Gems Financial</title>
+  <meta name="description" content="A simple system to start paying yourself first and build real wealth for your family." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --primary: #7DA7C2;
+      --primary-dark: #5b8dae;
+      --primary-light: rgba(125, 167, 194, 0.12);
+      --cta: #188bf6;
+      --accent: #37ca37;
+      --dark: #0d1117;
+      --dark-2: #131920;
+      --dark-card: #161e28;
+      --white: #ffffff;
+      --off-white: #f5f5f5;
+      --gray-light: #e2e8ed;
+      --gray: #6F6F6F;
+      --font-head: 'Montserrat', sans-serif;
+      --font-body: 'Open Sans', sans-serif;
+      --radius: 10px;
+      --radius-lg: 18px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--dark);
+      background: var(--white);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Header ── */
+    .doc-header {
+      background: var(--dark);
+      padding: 32px 40px 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .logo-wrap {
+      width: 226px;
+      height: 125px;
+      overflow: hidden;
+      position: relative;
+      flex-shrink: 0;
+      margin-bottom: 14px;
+    }
+    .logo-wrap img {
+      position: absolute;
+      width: 283px;
+      height: auto;
+      top: -79px;
+      left: -14px;
+    }
+    .header-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .header-brand .brand-name {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--primary);
+    }
+    .header-brand .doc-title {
+      font-family: var(--font-head);
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+    }
+    .header-brand .doc-sub {
+      font-size: 13px;
+      color: rgba(255,255,255,0.55);
+      margin-top: 4px;
+    }
+    .header-badge {
+      background: var(--primary-light);
+      border: 1px solid rgba(125,167,194,0.3);
+      border-radius: var(--radius);
+      padding: 12px 20px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .header-badge .badge-label {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--primary);
+      display: block;
+      margin-bottom: 2px;
+    }
+    .header-badge .badge-value {
+      font-family: var(--font-head);
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--white);
+    }
+
+    /* ── Intro strip ── */
+    .intro-strip {
+      background: var(--dark-2);
+      border-bottom: 1px solid rgba(125,167,194,0.15);
+      padding: 20px 40px;
+    }
+    .intro-strip p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+      max-width: 780px;
+      line-height: 1.65;
+    }
+    .intro-strip strong { color: var(--white); }
+
+    /* ── Body ── */
+    .doc-body {
+      padding: 40px 40px 0;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    /* ── Step block ── */
+    .step-block {
+      margin-bottom: 36px;
+    }
+    .step-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .step-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--dark);
+      color: var(--white);
+      font-family: var(--font-head);
+      font-size: 15px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 2px solid var(--primary);
+    }
+    .step-title {
+      font-family: var(--font-head);
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--dark);
+      letter-spacing: -0.3px;
+    }
+    .step-desc {
+      font-size: 13.5px;
+      color: var(--gray);
+      margin-bottom: 16px;
+      padding-left: 52px;
+      line-height: 1.65;
+    }
+
+    /* ── Table ── */
+    .hg-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--gray-light);
+      font-size: 13.5px;
+    }
+    .hg-table thead tr {
+      background: var(--dark);
+      color: var(--white);
+    }
+    .hg-table thead th {
+      font-family: var(--font-head);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 13px 16px;
+      text-align: left;
+    }
+    .hg-table thead th:first-child { border-radius: 0; }
+    .hg-table tbody tr {
+      border-bottom: 1px solid var(--gray-light);
+      transition: background 0.2s;
+    }
+    .hg-table tbody tr:last-child { border-bottom: none; }
+    .hg-table tbody tr:nth-child(even) { background: var(--off-white); }
+    .hg-table tbody tr:hover { background: rgba(125,167,194,0.07); }
+    .hg-table td {
+      padding: 13px 16px;
+      vertical-align: middle;
+      color: var(--dark);
+    }
+    .hg-table td.goal-col {
+      font-weight: 600;
+      color: var(--dark);
+    }
+    .hg-table td.suggestion-col {
+      color: var(--primary-dark);
+      font-weight: 500;
+    }
+    .hg-table td.write-col {
+      border-left: 2px dashed var(--gray-light);
+      color: var(--gray);
+      font-style: italic;
+      font-size: 12.5px;
+    }
+    .hg-table td.write-col input {
+      border: none;
+      outline: none;
+      background: transparent;
+      font-family: var(--font-body);
+      font-size: 13px;
+      color: var(--dark);
+      width: 100%;
+    }
+
+    /* ── Checklist table ── */
+    .check-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .check-table thead tr { background: var(--dark); }
+    .check-table thead th {
+      font-family: var(--font-head);
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      color: var(--white);
+      text-align: left;
+    }
+    .check-table tbody tr { border-bottom: 1px solid var(--gray-light); }
+    .check-table tbody tr:last-child { border-bottom: none; }
+    .check-table tbody tr:nth-child(even) { background: var(--off-white); }
+    .check-table td {
+      padding: 13px 16px;
+      vertical-align: middle;
+    }
+    .check-table td.check-col {
+      width: 36px;
+      text-align: center;
+    }
+    .check-table td.check-col input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .check-table td.task-col { font-weight: 500; color: var(--dark); }
+    .check-table td.note-col { font-size: 13px; color: var(--gray); font-style: italic; }
+
+    /* ── Transfer box ── */
+    .transfer-box {
+      background: var(--off-white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    .transfer-field label {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--primary-dark);
+      display: block;
+      margin-bottom: 6px;
+    }
+    .transfer-field input {
+      width: 100%;
+      border: 1px solid var(--gray-light);
+      border-radius: 6px;
+      padding: 10px 14px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--dark);
+      background: var(--white);
+      outline: none;
+    }
+    .transfer-field input:focus { border-color: var(--primary); }
+
+    /* ── Mindset cards ── */
+    .mindset-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 4px;
+    }
+    .mindset-card {
+      background: var(--off-white);
+      border: 1px solid var(--gray-light);
+      border-left: 3px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+    }
+    .mindset-card .mc-reminder {
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 4px;
+    }
+    .mindset-card .mc-tip {
+      font-size: 12.5px;
+      color: var(--gray);
+      line-height: 1.55;
+    }
+
+    /* ── Divider ── */
+    .section-divider {
+      border: none;
+      border-top: 1px solid var(--gray-light);
+      margin: 8px 0 36px;
+    }
+
+    /* ── Callout / bonus ── */
+    .bonus-block {
+      background: var(--dark);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      margin: 8px 0 36px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+    .bonus-icon {
+      font-size: 28px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .bonus-content {}
+    .bonus-eyebrow {
+      font-family: var(--font-head);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 6px;
+    }
+    .bonus-title {
+      font-family: var(--font-head);
+      font-size: 17px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 10px;
+      line-height: 1.25;
+    }
+    .bonus-body {
+      font-size: 13.5px;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.65;
+      max-width: 580px;
+    }
+    .bonus-body strong { color: var(--white); }
+
+    /* ── Footer CTA ── */
+    .doc-footer {
+      background: var(--dark-2);
+      margin-top: 40px;
+      padding: 32px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .footer-left {}
+    .footer-brand {
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 3px;
+    }
+    .footer-tagline {
+      font-size: 12px;
+      color: rgba(255,255,255,0.45);
+    }
+    .footer-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cta);
+      color: var(--white);
+      font-family: var(--font-head);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: var(--radius);
+      text-decoration: none;
+      letter-spacing: 0.3px;
+      transition: background 0.25s;
+      white-space: nowrap;
+    }
+    .footer-cta:hover { background: #1070d0; }
+    .footer-url {
+      font-size: 11.5px;
+      color: rgba(255,255,255,0.4);
+      margin-top: 6px;
+      font-family: var(--font-head);
+      letter-spacing: 0.5px;
+    }
+
+    /* ── Visual break ── */
+    .visual-break {
+      margin: 0 0 36px;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      position: relative;
+    }
+    .visual-break img {
+      width: 100%;
+      display: block;
+      border-radius: var(--radius-lg);
+    }
+    .visual-break-caption {
+      font-family: var(--font-head);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gray);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* ── Wayne quote strip ── */
+    .wayne-strip {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      background: var(--off-white);
+      border: 1px solid var(--gray-light);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      margin-bottom: 0;
+    }
+    .wayne-strip img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 3px solid var(--primary);
+    }
+    .wayne-strip blockquote {
+      font-size: 14px;
+      color: var(--dark);
+      line-height: 1.65;
+      font-style: italic;
+      border: none;
+      padding: 0;
+      margin: 0;
+    }
+    .wayne-strip .wayne-name {
+      font-family: var(--font-head);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      margin-top: 8px;
+      font-style: normal;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      .doc-header { flex-direction: column; align-items: flex-start; padding: 24px 20px 20px; }
+      .intro-strip { padding: 16px 20px; }
+      .doc-body { padding: 28px 20px 0; }
+      .mindset-grid { grid-template-columns: 1fr; }
+      .transfer-box { grid-template-columns: 1fr; }
+      .bonus-block { flex-direction: column; gap: 12px; padding: 22px 20px; }
+      .wayne-strip { flex-direction: column; text-align: center; padding: 22px 20px; }
+      .doc-footer { flex-direction: column; align-items: flex-start; padding: 24px 20px; }
+    }
+
+    @media print {
+      @page { size: 8.5in 11in; margin: 0; }
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+      body { font-size: 11px; line-height: 1.55; }
+
+      /* Header and full-bleed strips */
+      .doc-header { padding: 20px 28px 16px; }
+      .header-brand .doc-title { font-size: 20px; }
+      .header-brand .doc-sub { font-size: 11px; margin-top: 3px; }
+      .intro-strip { padding: 12px 28px; }
+      .intro-strip p { font-size: 11px; }
+
+      /* Body */
+      .doc-body { padding: 20px 28px 0; max-width: 100%; margin: 0; }
+
+      /* Scale logo down for print — keeps crop proportional */
+      .logo-wrap { width: 160px !important; height: 88px !important; margin-bottom: 8px; }
+      .logo-wrap img { width: 200px !important; top: -56px !important; left: -10px !important; }
+
+      /* Step blocks */
+      .step-block { margin-bottom: 18px; }
+      .step-header { margin-bottom: 8px; }
+      .step-desc { font-size: 10.5px; margin-bottom: 10px; }
+
+      /* Tables — allow multi-row tables to break across pages naturally */
+      .hg-table th, .hg-table td { padding: 6px 10px; font-size: 10.5px; }
+      .hg-table-wrap { margin-bottom: 14px; }
+      /* Keep checklist and transfer together — they're short */
+      .check-table { page-break-inside: avoid; break-inside: avoid; }
+      .transfer-box { page-break-inside: avoid; break-inside: avoid; }
+      .transfer-field { padding: 8px 10px; }
+      .transfer-label { font-size: 9px; }
+      .transfer-value { font-size: 18px; }
+
+      /* Mindset cards — keep grid together */
+      .mindset-grid { page-break-inside: avoid; break-inside: avoid; gap: 10px; }
+      .mindset-card { padding: 14px 16px; }
+      .mindset-card .card-title { font-size: 11px; }
+      .mindset-card .card-body { font-size: 10px; }
+
+      /* Bonus + closing — keep each block together, push to logical break */
+      .bonus-block { page-break-inside: avoid; break-inside: avoid; margin-top: 16px; padding: 18px 22px; }
+      .bonus-title { font-size: 13px; }
+      .bonus-body { font-size: 10.5px; }
+
+      /* Wayne strip and footer — always keep together */
+      .wayne-strip { page-break-inside: avoid; break-inside: avoid; padding: 20px 28px; gap: 20px; }
+      .wayne-photo { width: 68px; height: 68px; }
+      .wayne-quote { font-size: 11px; }
+      .doc-footer { page-break-inside: avoid; break-inside: avoid; padding: 22px 28px; }
+      .footer-headline { font-size: 16px; }
+      .footer-sub { font-size: 11px; }
+      .cta-btn { padding: 10px 24px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="doc-header">
+    <div class="header-brand">
+      <div class="logo-wrap"><img src="img/logo-blue.png" alt="Hidden Gems Financial" /></div>
+      <div class="doc-title">Family Profit First<br>Setup Guide</div>
+      <div class="doc-sub">A simple system to start paying yourself first and build real wealth.</div>
+    </div>
+    <div class="header-badge">
+      <span class="badge-label">Step-by-Step</span>
+      <div class="badge-value">3 Steps</div>
+    </div>
+  </header>
+
+  <!-- INTRO STRIP -->
+  <div class="intro-strip">
+    <p>
+      Most families spend first and save whatever is left. That is why there is never anything left.
+      <strong>Profit First flips the order.</strong> You pay yourself a set amount on every payday before a single bill gets touched.
+      This guide walks you through exactly how to set it up in about 20 minutes.
+    </p>
+  </div>
+
+  <!-- BODY -->
+  <div class="doc-body">
+
+    <!-- STEP 1 -->
+    <div class="step-block">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <div class="step-title">Name Your Goal — Pick Your Why Bucket</div>
+      </div>
+      <p class="step-desc">
+        A savings account with a generic name is easy to raid. An account named
+        <em>"Dream Home Down Payment"</em> is harder to touch. Name yours after what it is building
+        toward and it becomes real. Choose your goal below and write your personal name for the account.
+      </p>
+
+      <table class="hg-table">
+        <thead>
+          <tr>
+            <th style="width: 28%;">Your Goal</th>
+            <th style="width: 38%;">Suggested Account Name</th>
+            <th style="width: 34%;">Your Personal Name</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="goal-col">✈️ Dream Vacation</td>
+            <td class="suggestion-col">Family Adventure Fund</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">💳 Pay Off Debt</td>
+            <td class="suggestion-col">Debt-Free Future Account</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">🏡 Buy a Home</td>
+            <td class="suggestion-col">Dream Home Down Payment</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">⏰ Buy Back Time</td>
+            <td class="suggestion-col">Time Freedom Fund</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">🚗 New Vehicle</td>
+            <td class="suggestion-col">New Wheels Account</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">🛡️ Emergency Buffer</td>
+            <td class="suggestion-col">Safety Net Fund</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">🌱 Kids' Future</td>
+            <td class="suggestion-col">Next Generation Fund</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">💼 Business Launch</td>
+            <td class="suggestion-col">Freedom Business Fund</td>
+            <td class="write-col"><input type="text" placeholder="Write yours here..." /></td>
+          </tr>
+          <tr>
+            <td class="goal-col">✏️ Something Else</td>
+            <td class="suggestion-col" style="color: var(--gray); font-style: italic;">Your goal, your name</td>
+            <td class="write-col"><input type="text" placeholder="Name it yourself..." /></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- STEP 2 -->
+    <div class="step-block">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <div class="step-title">Set Up Your Account and Automate the Transfer</div>
+      </div>
+      <p class="step-desc">
+        Open a dedicated account specifically for your Why Bucket — completely separate from your everyday checking account.
+        Keeping it separate removes temptation. Then set up an automatic transfer so you never have to decide whether to save.
+        The decision is already made. Start small if you need to. Even $25 per week builds the habit.
+      </p>
+
+      <table class="check-table">
+        <thead>
+          <tr>
+            <th style="width: 36px;"></th>
+            <th style="width: 55%;">Task</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="check-col"><input type="checkbox" /></td>
+            <td class="task-col">🏦 Open a dedicated account for your Why Bucket</td>
+            <td class="note-col">Keep it completely separate from your everyday checking account</td>
+          </tr>
+          <tr>
+            <td class="check-col"><input type="checkbox" /></td>
+            <td class="task-col">✏️ Rename the account with your Why Bucket name</td>
+            <td class="note-col">Most banks let you nickname accounts directly in the app</td>
+          </tr>
+          <tr>
+            <td class="check-col"><input type="checkbox" /></td>
+            <td class="task-col">🔗 Link it to your primary checking account</td>
+            <td class="note-col">You transfer from checking into this account automatically</td>
+          </tr>
+          <tr>
+            <td class="check-col"><input type="checkbox" /></td>
+            <td class="task-col">💰 Set your transfer amount (start with what you can)</td>
+            <td class="note-col">A range of $25–$550 per week is a solid starting point</td>
+          </tr>
+          <tr>
+            <td class="check-col"><input type="checkbox" /></td>
+            <td class="task-col">📅 Schedule the auto-transfer for your payday</td>
+            <td class="note-col">Money leaves before you see it. That is the whole system.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="transfer-box">
+        <div class="transfer-field">
+          <label>My Auto-Transfer Amount</label>
+          <input type="text" placeholder="e.g. $250 / week" />
+        </div>
+        <div class="transfer-field">
+          <label>My Transfer Date</label>
+          <input type="text" placeholder="e.g. Every Friday (payday)" />
+        </div>
+        <div class="transfer-field">
+          <label>My Bank / Account Name</label>
+          <input type="text" placeholder="e.g. SoFi — Dream Home Fund" />
+        </div>
+        <div class="transfer-field">
+          <label>My 90-Day Savings Target</label>
+          <input type="text" placeholder="e.g. $3,000 by July 1" />
+        </div>
+      </div>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- STEP 3 -->
+    <div class="step-block">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <div class="step-title">Treat It Like a Bill That Pays You</div>
+      </div>
+      <p class="step-desc">
+        The transfer is non-negotiable. Not flexible. Not optional when money feels tight.
+        The discipline you build in the first 90 days is the foundation everything else gets built on.
+        These four reminders will keep you on track.
+      </p>
+
+      <div class="mindset-grid">
+        <div class="mindset-card">
+          <div class="mc-reminder">🧾 Prioritize It Like Rent</div>
+          <div class="mc-tip">Your savings transfer comes before discretionary spending. You are a bill. Pay yourself on time, every time.</div>
+        </div>
+        <div class="mindset-card">
+          <div class="mc-reminder">🛡️ Protect It When It Gets Hard</div>
+          <div class="mc-tip">Discipline built during the hard months is the discipline that actually changes your financial future. Protect the transfer.</div>
+        </div>
+        <div class="mindset-card">
+          <div class="mc-reminder">📈 Track Your Progress</div>
+          <div class="mc-tip">Every deposit is a win. Log it. Watch the number grow. Progress you can see creates momentum you can feel.</div>
+        </div>
+        <div class="mindset-card">
+          <div class="mc-reminder">🤝 Give Yourself Grace</div>
+          <div class="mc-tip">This is a behavior change. It takes time to become natural. If you miss a week, do not quit. Adjust and continue.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BONUS -->
+    <div class="bonus-block">
+      <div class="bonus-icon">💡</div>
+      <div class="bonus-content">
+        <span class="bonus-eyebrow">The Next Level</span>
+        <div class="bonus-title">When Your Habit Is Built, Infinite Banking Changes Everything</div>
+        <p class="bonus-body">
+          Once the habit is built, the next move is a structured whole life policy used as your personal banking system.
+          <strong>Infinite Banking gives you guaranteed, consistent growth with no market risk.</strong>
+          Your money grows tax-advantaged, you can access it within 30 days, and it continues to compound as if you never touched it.
+          When you are ready to take that step, that is the conversation we have.
+        </p>
+      </div>
+    </div>
+
+    <!-- WAYNE QUOTE -->
+    <div class="wayne-strip">
+      <img src="img/wayne.jpeg" alt="Wayne M. Carr, Hidden Gems Financial" />
+      <div>
+        <blockquote>
+          "I pulled up beside them to help them — not across the table to present them with a deal.
+          I educated them so they understood, put them in a better situation, and helped them build
+          confidence in what we were doing."
+        </blockquote>
+        <div class="wayne-name">Wayne M. Carr &nbsp;·&nbsp; Founder, Hidden Gems Financial &nbsp;·&nbsp; Operating Since 2015</div>
+      </div>
+    </div>
+
+  </div><!-- /doc-body -->
+
+  <!-- FOOTER -->
+  <footer class="doc-footer">
+    <div class="footer-left">
+      <div class="footer-brand">Hidden Gems Financial</div>
+      <div class="footer-tagline">Bespoke Financial Strategies · Infinite Banking · Trust · Tax Mitigation</div>
+      <div class="footer-url">hiddengemsfinancial.com</div>
+    </div>
+    <div>
+      <a href="https://www.hiddengemsfinancial.com/book-an-appointment" class="footer-cta">Create Your Strategy</a>
+      <div class="footer-url" style="text-align: right; margin-top: 8px;">Discovery calls are complimentary.</div>
+    </div>
+  </footer>
+
+</body>
+</html>
